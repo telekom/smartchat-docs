@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 340" width="880" height="340" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif">
+  <title>How smartchat-triage works: a report becomes an issue, the agent ends in one of four outcomes, and the team steers it with comments</title>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#9ca3af"/>
+    </marker>
+    <marker id="arrow-accent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#6366f1"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="880" height="340" rx="12" fill="#f9fafb" stroke="#e5e7eb"/>
+
+  <!-- Main flow -->
+  <g>
+    <rect x="24" y="96" width="140" height="64" rx="8" fill="#ffffff" stroke="#d1d5db"/>
+    <text x="94" y="124" text-anchor="middle" font-size="14" font-weight="600" fill="#111827">Support report</text>
+    <text x="94" y="143" text-anchor="middle" font-size="11" fill="#6b7280">Teams → Service Desk</text>
+
+    <rect x="200" y="96" width="140" height="64" rx="8" fill="#ffffff" stroke="#d1d5db"/>
+    <text x="270" y="124" text-anchor="middle" font-size="14" font-weight="600" fill="#111827">Issue</text>
+    <text x="270" y="143" text-anchor="middle" font-size="11" fill="#6b7280">label support</text>
+
+    <rect x="376" y="96" width="168" height="64" rx="8" fill="#eef2ff" stroke="#6366f1" stroke-width="1.5"/>
+    <text x="460" y="124" text-anchor="middle" font-size="14" font-weight="700" fill="#312e81">smartchat-triage</text>
+    <text x="460" y="143" text-anchor="middle" font-size="11" fill="#4f46e5">polls every 2 minutes</text>
+
+    <path d="M612 98 L642 128 L612 158 L582 128 Z" fill="#ffffff" stroke="#d1d5db"/>
+    <text x="612" y="132" text-anchor="middle" font-size="11" font-weight="600" fill="#111827">gate</text>
+    <text x="612" y="178" text-anchor="middle" font-size="10" fill="#6b7280">only refuses</text>
+
+    <line x1="164" y1="128" x2="198" y2="128" stroke="#9ca3af" stroke-width="1.5" marker-end="url(#arrow)"/>
+    <line x1="340" y1="128" x2="374" y2="128" stroke="#9ca3af" stroke-width="1.5" marker-end="url(#arrow)"/>
+    <line x1="544" y1="128" x2="580" y2="128" stroke="#9ca3af" stroke-width="1.5" marker-end="url(#arrow)"/>
+  </g>
+
+  <!-- Outcomes -->
+  <g>
+    <text x="684" y="22" font-size="11" font-weight="600" fill="#6b7280" letter-spacing="0.4">ONE OF FOUR OUTCOMES</text>
+
+    <rect x="684" y="32" width="172" height="44" rx="6" fill="#ffffff" stroke="#d1d5db"/>
+    <rect x="684" y="32" width="5" height="44" rx="2" fill="#22c55e"/>
+    <text x="700" y="51" font-size="13" font-weight="600" fill="#111827">Known</text>
+    <text x="700" y="67" font-size="11" fill="#6b7280">duplicate or released fix</text>
+
+    <rect x="684" y="86" width="172" height="44" rx="6" fill="#ffffff" stroke="#d1d5db"/>
+    <rect x="684" y="86" width="5" height="44" rx="2" fill="#eab308"/>
+    <text x="700" y="105" font-size="13" font-weight="600" fill="#111827">Question</text>
+    <text x="700" y="121" font-size="11" fill="#6b7280">to the reporter</text>
+
+    <rect x="684" y="140" width="172" height="44" rx="6" fill="#ffffff" stroke="#d1d5db"/>
+    <rect x="684" y="140" width="5" height="44" rx="2" fill="#f97316"/>
+    <text x="700" y="159" font-size="13" font-weight="600" fill="#111827">Finding</text>
+    <text x="700" y="175" font-size="11" fill="#6b7280">cause and fix, for the team</text>
+
+    <rect x="684" y="194" width="172" height="44" rx="6" fill="#ffffff" stroke="#6366f1" stroke-width="1.5"/>
+    <rect x="684" y="194" width="5" height="44" rx="2" fill="#6366f1"/>
+    <text x="700" y="213" font-size="13" font-weight="600" fill="#111827">Merge request</text>
+    <text x="700" y="229" font-size="11" fill="#6b7280">fix and test, for review</text>
+
+    <path d="M500 96 C 520 50, 600 54, 682 54" fill="none" stroke="#9ca3af" stroke-width="1.5" marker-end="url(#arrow)"/>
+    <path d="M530 96 C 560 70, 650 100, 682 108" fill="none" stroke="#9ca3af" stroke-width="1.5" marker-end="url(#arrow)"/>
+    <path d="M642 128 C 660 140, 665 162, 682 162" fill="none" stroke="#9ca3af" stroke-width="1.5" marker-end="url(#arrow)"/>
+    <path d="M642 128 C 662 160, 660 216, 682 216" fill="none" stroke="#9ca3af" stroke-width="1.5" marker-end="url(#arrow)"/>
+  </g>
+
+  <!-- Team steering -->
+  <g>
+    <rect x="376" y="262" width="168" height="56" rx="8" fill="#ffffff" stroke="#d1d5db"/>
+    <circle cx="400" cy="290" r="11" fill="none" stroke="#6b7280" stroke-width="1.5"/>
+    <circle cx="400" cy="286" r="4" fill="#6b7280"/>
+    <path d="M393 297 Q400 291 407 297" fill="none" stroke="#6b7280" stroke-width="1.5"/>
+    <text x="420" y="286" font-size="14" font-weight="600" fill="#111827">Team</text>
+    <text x="420" y="303" font-size="11" fill="#6b7280">steers with comments</text>
+
+    <path d="M376 290 C 300 290, 270 230, 270 162" fill="none" stroke="#6366f1" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#arrow-accent)"/>
+    <text x="258" y="232" text-anchor="end" font-size="11" fill="#4f46e5" font-weight="600">comment on the issue</text>
+    <text x="258" y="247" text-anchor="end" font-size="11" fill="#4f46e5">starts a new run</text>
+
+    <path d="M544 290 L 770 290 L 770 240" fill="none" stroke="#6366f1" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#arrow-accent)"/>
+    <text x="566" y="276" font-size="11" fill="#4f46e5" font-weight="600">code-owner review on the MR</text>
+    <text x="566" y="310" font-size="11" fill="#4f46e5">change-gate → fixup! + answer</text>
+  </g>
+</svg>
